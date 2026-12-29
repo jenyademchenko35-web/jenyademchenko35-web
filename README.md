@@ -6,6 +6,10 @@
 
 **[Открыть «Темп»](https://jenyademchenko35-web.github.io/tempo-workout/ru/)** · [Telegram-канал](https://t.me/tempo_workout_app) · [Код](https://github.com/jenyademchenko35-web/tempo-workout) · [Скачать](https://github.com/jenyademchenko35-web/tempo-workout/releases/latest) · [Предложить идею](https://github.com/jenyademchenko35-web/tempo-workout/issues/new)
 
+**[Челлендж «3 из 7» в Telegram](https://t.me/tempo_workout_app/6)**
+
+Отметь по одному подходу в три разных дня за неделю, чтобы открыть облик «Неон». [Начать челлендж в трекере →](https://jenyademchenko35-web.github.io/tempo-workout/3/?lang=ru)
+
 Работает на телефоне и компьютере, в том числе офлайн. Семь языков, светлая и тёмная темы. Регистрация не нужна, записи остаются на устройстве.
 
 ---
